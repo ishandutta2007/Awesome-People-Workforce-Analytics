@@ -79,7 +79,7 @@ The **People & Workforce Analytics market** is estimated at **$3.2B–$4.5B (202
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description | Best For |
+| Project | GitHub_Stars | Description | Best For |
 |---------|-------|-------------|----------|
 | **[awesome-people-analytics](https://github.com/ishandutta2007/awesome-people-analytics)** | <a href="https://github.com/ishandutta2007/awesome-people-analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/awesome-people-analytics?style=social&color=white" alt="Stars" /></a> | Curated list of people analytics resources, papers, tools & datasets | Researchers & practitioners wanting a comprehensive knowledge base |
 | **[employee-attrition-prediction](https://github.com/ishandutta2007/employee-attrition-prediction)** | <a href="https://github.com/ishandutta2007/employee-attrition-prediction/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/employee-attrition-prediction?style=social&color=white" alt="Stars" /></a> | End-to-end attrition prediction pipeline with XGBoost, SHAP & Streamlit (96% AUC) | Teams wanting production-ready attrition prediction with explainability |
@@ -91,7 +91,7 @@ The **People & Workforce Analytics market** is estimated at **$3.2B–$4.5B (202
 | **[ann-attrition-predictor](https://github.com/ishandutta2007/ann-attrition-predictor)** | <a href="https://github.com/ishandutta2007/ann-attrition-predictor/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/ann-attrition-predictor?style=social&color=white" alt="Stars" /></a> | ANN-based predictor with SMOTE, FastAPI backend & Streamlit dashboard | Teams wanting deep learning approach to attrition risk scoring |
 | **[hr-attrition-analysis-multi](https://github.com/ishandutta2007/hr-attrition-analysis-multi)** | <a href="https://github.com/ishandutta2007/hr-attrition-analysis-multi/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/hr-attrition-analysis-multi?style=social&color=white" alt="Stars" /></a> | Predictive modeling (91.84% accuracy) across Excel/Python/SPSS/Tableau on 1,470 IBM employees | Teams wanting multi-tool comparison for attrition drivers |
 
-> **Sorting**: Table is sorted by **GitHub Stars** descending — most popular projects first.
+> **Sorting**: Table is sorted by **GitHub_Stars** descending — most popular projects first.
 
 ---
 
@@ -112,7 +112,7 @@ The **People & Workforce Analytics market** is estimated at **$3.2B–$4.5B (202
 
 1. **Fork** the repo
 2. **Add/edit** entries in `README.md` (follow existing table format)
-3. **Include**: name, link, pricing, free tier, company size (SaaS) / stars (OSS), 1–2 sentence description, category
+3. **Include**: name, link, pricing, free tier, company size (SaaS) / GitHub_Stars (OSS), 1–2 sentence description, category
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
